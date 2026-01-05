@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The GOAT List</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.0.0/build/pure-min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="layout">
+    <a href="#menu" id="menuLink" class="menu-link">
+        <span></span>
+    </a>
+
+    <div id="menu">
+        <div class="pure-menu">
+            <a class="pure-menu-heading" href="index.html">My Journey</a>
+            <ul class="pure-menu-list">
+                <li class="pure-menu-item">
+                    <a href="index.html" class="pure-menu-link">Fighter Profile</a>
+                </li>
+                <li class="pure-menu-item pure-menu-selected">
+                    <a href="portfolio.html" class="pure-menu-link">The GOAT List</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="main">
+        <div class="container">
+            <div class="header">
+                <h1>Best UFC Fighters of Today!</h1>
+                <h3>No one in the universe knows ball like me</h3>
+            </div>
+            
+            <div class="content">
+                <div class="fighters-section">
+                    <h4>I would like to take a moment to list my GOATs:</h4>
+                    <ol>
+                    <li>Islam</li>
+                    <li>Mighty Mouse</li>
+                    <li>GSP</li>
+                    <li>Volk</li>
+                    <li>Ilia Topuria</li>
+                    </ol>
+                </div>
+
+                <hr>
+
+                <img class="pure-img-responsive" src="fighter.jpg" alt="goat"/>
+
+                <div class="reasoning-section">
+                    <h2>Reasoning for each:</h2>
+                    <div class="reason-box">
+                    <p><strong>Islam:</strong> Has beat the best in the hardest division and is a double champion.</p>
+                    </div>
+                    <div class="reason-box">
+                    <p><strong>Mighty Mouse:</strong> Is the greatest flyweight and was forced into another promotion because he was too dominant.</p>
+                    </div>
+                    <div class="reason-box">
+                    <p><strong>GSP:</strong> Has also beat the best in his division but has had controversial calls.</p>
+                    </div>
+                    <div class="reason-box">
+                    <p><strong>Volk:</strong> Has reigned in featherweight for years before losing badly.</p>
+                    </div>
+                    <div class="reason-box">
+                    <p><strong>Ilia Topuria:</strong> Has knocked out Volk, Holloway, and Charles.</p>
+                    </div>
+                </div>
+
+                <div class="candy">
+                    <p>I thought JDM would win. He did not.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+(function (window, document) {
+    var layout   = document.getElementById('layout'),
+        menu     = document.getElementById('menu'),
+        menuLink = document.getElementById('menuLink'),
+        content  = document.getElementById('main');
+
+    function toggleAll(e) {
+        var active = 'active';
+        e.preventDefault();
+        layout.classList.toggle(active);
+        menu.classList.toggle(active);
+        menuLink.classList.toggle(active);
+    }
+
+    menuLink.onclick = function (e) {
+        toggleAll(e);
+    };
+
+    content.onclick = function(e) {
+        if (menu.classList.contains('active')) {
+            toggleAll(e);
+        }
+    };
+}(this, this.document));
+</script>
+
+</body>
+</html>
